@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-transparent custom-navbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-success" href="#">THEPRO</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Resume</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Portfolio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Blog</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <section class="container hero-section">
+    <div class="row align-items-center d-flex hero-row">
+      <!-- Text -->
+      <div class="col-md-6 text-start text-wrapper animate__animated animate__fadeInUp">
+        <p class="fs-4">Hi There!</p>
+        <h1><strong>I am <span class="text-success">Dhiyaa Ulhaq</span></strong></h1>
+        <p class="text-muted">I love building things that make people's lives easier.</p>
+        <a href="#contact" class="btn btn-success mt-3">Contact Me</a>
+      </div>
+
+      <!-- Image -->
+      <div class="col-md-6 animate__animated animate__fadeInUp">
+        <div class="image-container">
+          <img src="assets/me.jpg" alt="Profile" class="profile-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="about" class="about fade-in">
+    <img src="assets/dhiyaa.png" alt="Your Photo" class="profile-img" />
+    <h2>About Me</h2>
+    <p>Hello, I'm Dhiyaa Ulhaq, Information Technology student at CEP-CCIT, Faculty Engineering, Universitas Indonesia. as IT student I'm deeply interested in front-end development, and also designing UI/UX. I'm currently seeking internship opportunities to gain skill and experience. Let's build an app and web together!</p>
+    <h3>Skills</h3>
+    <div class="skills">
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Firebase</span>
+      <span class="skill">Node.js</span>
+    </div>
+  </section>
+
+  <section id="projects" class="projects fade-in">
+    <h2>My Projects</h2>
+  
+    <div class="project-item">
+      <img src="assets/project1.jpeg" alt="Project 1">
+      <div class="project-desc">
+        <h3>Project 1</h3>
+        <p>Description of your first project goes here. Mention what tools or skills you used.</p>
+        <button class="see-button">See</button>
+      </div>
+    </div>
+  
+    <div class="project-item">
+      <img src="assets/project2.png" alt="Project 2">
+      <div class="project-desc">
+        <h3>Project 2</h3>
+        <p>Description of your second project goes here. Mention what you learned or improved.</p>
+        <button class="see-button">See</button>
+      </div>
+    </div>
+  
+    <div class="project-item">
+      <img src="assets/project3.png" alt="Project 3">
+      <div class="project-desc">
+        <h3>Project 3</h3>
+        <p>Description of your third project goes here. You can link to GitHub or a live demo.</p>
+        <button class="see-button">See</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact fade-in">
+    <h2>Contact Me</h2>
+    <div class="socials">
+      <p>Email: dhiyaaulhaq2605@gmail.com</p>
+      <p>LinkedIn: linkedin.com/in/yourprofile</p>
+      <p>GitHub: github.com/yourusername</p>
+    </div>
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Dhiyaa Ulhaq. All rights reserved.</p>
+  </footer>
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    }, { threshold: 0.3 });
+  
+    faders.forEach(el => observer.observe(el));
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  
+</body>
+</html>
